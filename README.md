@@ -39,7 +39,7 @@ initial begin
     A = 1; B = 1; #10;
 
     #10 $finish;
-end
+endmodule
 
 
 
