@@ -20,8 +20,8 @@ exp1_boolean_min_tb.v	Verilog testbench
 exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
-module fun ( input wire A, input wire B, output wire F ); assign F = (~A) | B ; // F = A' + B endmodule
 
+module fun ( input wire A, input wire B, output wire F ); assign F = (~A) | B ; // F = A' + B endmodule
 
 ## TestBench Program
 module tb; reg A, B; wire F; // Instantiate the design under test (DUT) fun uut ( .A(A), .B(B), .F(F) );
@@ -40,7 +40,6 @@ initial begin
 
     #10 $finish;
 end
-
 
 
 
@@ -98,8 +97,8 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
+<img width="1082" height="552" alt="image" src="https://github.com/user-attachments/assets/1565212a-3968-45a2-a101-177b65a72af0" />
 
-<img width="1072" height="601" alt="image" src="https://github.com/user-attachments/assets/edd575a6-3bd5-45da-83c5-bb9f4e215111" />
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
